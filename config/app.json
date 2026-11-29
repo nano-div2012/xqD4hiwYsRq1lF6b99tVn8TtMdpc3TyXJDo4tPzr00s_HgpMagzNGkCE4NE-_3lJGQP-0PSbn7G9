@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Indoblox Beta",
+  "packageName": "com.web2apk.indobloxbeta8lnt",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "audio",
+    "file_manager"
+  ]
 }
